@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AllForOneApiJD")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90cdb9150e81f8a8753d799da778969cc1acba77")]
 [assembly: System.Reflection.AssemblyProductAttribute("AllForOneApiJD")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AllForOneApiJD")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

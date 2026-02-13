@@ -11,15 +11,16 @@ namespace AllForOneApiJD.Controllers
     [Route("[controller]")]
     public class MadLibController : ControllerBase
     {
-        private readonly MadLibService _service;
-        public MadLibController(MadLibService service)
+        private readonly MadLibService _MadLibService;
+        public MadLibController(MadLibService madLibService)
         {
-            _service = service;
+            _MadLibService = madLibService;
         }
-        [HttpGet("Create/{name}/{weirdObject}/{action}/{place}")]
-        public string Create(string name, string weirdObject, string action, string place)
+        [HttpGet]
+        [Route("Story/{name}/{weirdObject}")]
+        public string MadLibStory(string name, string weirdObject, string place, string action)
         {
-            return _service.MadlibChoices(name, weirdObject, action, place);
+           return _MadLibService.MadLibChoices(name, weirdObject, place, action);
         }
     }
 }

@@ -6,17 +6,6 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddControllers();
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
-builder.Services.AddCors(options =>
-{
-    options.AddPolicy("AllowAll", policy =>
-    {
-        policy.AllowAnyOrigin()
-              .AllowAnyMethod()
-              .AllowAnyHeader();
-    });
-});
 builder.Services.AddScoped<HelloWorldService>();
 builder.Services.AddScoped<AskingQuestionsService>();
 builder.Services.AddScoped<AddingTwoNumbersService>();
@@ -28,6 +17,17 @@ builder.Services.AddScoped<Magic8BallService>();
 builder.Services.AddScoped<GuessItService>();
 builder.Services.AddScoped<RestaurantPickerService>();
 builder.Services.AddScoped<GreaterOrLessService>();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAll", policy =>
+    {
+        policy.AllowAnyOrigin()
+              .AllowAnyMethod()
+              .AllowAnyHeader();
+    });
+});
 
 var app = builder.Build();
 
@@ -38,8 +38,8 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-app.UseHttpsRedirection();
 app.UseCors("AllowAll");
+app.UseHttpsRedirection();
 
 
 app.UseAuthorization();

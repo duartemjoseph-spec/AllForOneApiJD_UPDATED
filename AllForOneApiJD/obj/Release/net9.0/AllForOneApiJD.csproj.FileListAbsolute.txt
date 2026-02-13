@@ -19,6 +19,7 @@ C:\Users\littl\OneDrive\Documents\Academy\CodeStack Level2\Assignments Level2\Al
 C:\Users\littl\OneDrive\Documents\Academy\CodeStack Level2\Assignments Level2\AllForOneApiJD_UPDATED\AllForOneApiJD\obj\Release\net9.0\AllForOneApiJD.csproj.CoreCompileInputs.cache
 C:\Users\littl\OneDrive\Documents\Academy\CodeStack Level2\Assignments Level2\AllForOneApiJD_UPDATED\AllForOneApiJD\obj\Release\net9.0\AllForOneApiJD.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\littl\OneDrive\Documents\Academy\CodeStack Level2\Assignments Level2\AllForOneApiJD_UPDATED\AllForOneApiJD\obj\Release\net9.0\AllForOneApiJD.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\littl\OneDrive\Documents\Academy\CodeStack Level2\Assignments Level2\AllForOneApiJD_UPDATED\AllForOneApiJD\obj\Release\net9.0\AllForOneApiJD.sourcelink.json
 C:\Users\littl\OneDrive\Documents\Academy\CodeStack Level2\Assignments Level2\AllForOneApiJD_UPDATED\AllForOneApiJD\obj\Release\net9.0\rjimswa.dswa.cache.json
 C:\Users\littl\OneDrive\Documents\Academy\CodeStack Level2\Assignments Level2\AllForOneApiJD_UPDATED\AllForOneApiJD\obj\Release\net9.0\rjsmrazor.dswa.cache.json
 C:\Users\littl\OneDrive\Documents\Academy\CodeStack Level2\Assignments Level2\AllForOneApiJD_UPDATED\AllForOneApiJD\obj\Release\net9.0\rjsmcshtml.dswa.cache.json
